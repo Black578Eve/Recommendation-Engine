@@ -1,6 +1,8 @@
 import streamlit as st
+import pandas as pd
+import plotly.express as px
 
-st.title("🛍️ Recommendation Engine 🛒🛒")
+st.title("🛍️ Recommendation Engine 🛒")
 
 recommendations = {
     'Phone': {'case': 18, 'earpiece': 12, 'charger': 15, 'screen guard': 14},
